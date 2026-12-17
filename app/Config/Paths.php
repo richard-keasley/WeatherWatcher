@@ -24,7 +24,7 @@ class Paths
      * the path if the folder is not in the same directory as this file.
      */
 
-	public string $systemDirectory = '/home/basecamp/ci/4.7.6/system';
+	public string $systemDirectory = '/home/basecamp/ci/4.7.7/system';
 
     /**
      * ---------------------------------------------------------------
